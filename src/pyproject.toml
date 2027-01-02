@@ -46,7 +46,7 @@ tbwp = [
     "beautifulsoup4==4.15.0",
     "requests==2.34.2",
     "pysocks==1.7.1",
-    "pycparser==3.12",
+    "pycparser==3.13",
     "packaging==26.4",
     "cryptography==51.0.1",
 ]
@@ -56,7 +56,7 @@ wm = [
     "packaging==26.4",
     "beautifulsoup4==4.15.0",
     "pysocks==1.7.1",
-    "pycparser==3.12",
+    "pycparser==3.13",
     "sniffio==1.3.1",
     "typing_extensions==4.16.0",
     "webdriver-manager==4.1.2",
